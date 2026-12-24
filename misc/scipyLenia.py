@@ -1,3 +1,5 @@
+# refer to readme for run instructions
+
 import numpy as np
 import pygame
 from scipy.signal import convolve2d
