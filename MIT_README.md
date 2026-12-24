@@ -7,3 +7,5 @@ The compiler (if that's the right term) for some of these files was the x64 Nati
 On that note, I have tried to add executables wherever possible so that you can run my programs yourselves. Though maybe because of internet safety practices you don't want to open them, that's up to you.
 
 For the GPU programs, an NVIDIA GPU may be necessary to run even the .exe file, as I used their environment for my projects.
+
+FYI, many files were renamed after uploading to avoid confusion.
