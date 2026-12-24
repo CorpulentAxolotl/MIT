@@ -377,8 +377,8 @@ static void KeyCallback(GLFWwindow* window,
                 float dz = cor.z - electron1.z;
 
                 double V =
-                    -4.0 / sqrt((double)cor.x*cor.x + (double)cor.y*cor.y + (double)cor.z*cor.z + 1e-6 * L * L * L)
-                    +3.0 / sqrt((double)dx*dx + (double)dy*dy + (double)dz*dz + 1e-6 * L * L * L);
+                    -2.0 / sqrt((double)cor.x*cor.x + (double)cor.y*cor.y + (double)cor.z*cor.z + 1e-6 * L * L * L)
+                    +1.5 / sqrt((double)dx*dx + (double)dy*dy + (double)dz*dz + 1e-6 * L * L * L);
 
                 trips.emplace_back(p, p, kin_diag + V);
 
