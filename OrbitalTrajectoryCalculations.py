@@ -1,6 +1,7 @@
 """
 The only purpose of this program was to figure out the math for my usable frames black hole sim.
-If you run this, it'll just be a green ball traveling in an elliptical orbit around a mass. The travel is not realistic whatsoever, just constant travel speed.
+If you run this, it'll just be a green ball traveling in an elliptical orbit around a mass. 
+The travel is not realistic whatsoever, just constant travel speed.
 """
 
 
