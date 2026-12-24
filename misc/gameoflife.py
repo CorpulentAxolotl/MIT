@@ -1,5 +1,5 @@
 # refer to the README for instructions
-
+# if you read into this code, you may spot the amazing naming habits of a 9th grader
 
 import pygame
 import math
@@ -65,6 +65,10 @@ while running:
         if event.type == pygame.KEYDOWN:
             if pygame.key.get_pressed()[pygame.K_p]:
                 pause = not pause
+            if pygame.key.get_pressed()[pygame.K_r]:
+                for i in range(len(this_gen)):
+                    for j in range(len(this_gen[0])):
+                        this_gen[i][j] = random.choice([0,1,0,0,0,0])
     if pygame.mouse.get_pressed()[0]:
         mouseDown = True
         if pause:
