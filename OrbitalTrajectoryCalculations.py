@@ -1,3 +1,10 @@
+"""
+The only purpose of this program was to figure out the math for my usable frames black hole sim.
+If you run this, it'll just be a green ball traveling in an elliptical orbit around a mass. The travel is not realistic whatsoever, just constant travel speed.
+"""
+
+
+
 import pygame
 import numpy as np
 from math import sqrt, atan2, cos, sin
