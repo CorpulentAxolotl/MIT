@@ -1,19 +1,3 @@
-// volume_slice_viewer.cpp
-// Build (example):
-//   g++ volume_slice_viewer.cpp -O2 -std=c++17 -Ipath/to/glad/include -Ipath/to/glfw/include \
-//       path/to/glad/src/glad.c -Lpath/to/glfw/lib -lglfw -lopengl32 -o viewer.exe
-//
-// Requirements:
-//   - You already have GLFW + GLAD set up.
-//   - OpenGL 3.3 core.
-//
-// What this does:
-//   - Uploads an NxNxN float volume as a 3D texture (GL_R32F)
-//   - Renders a slice plane through the volume
-//   - Mouse wheel scroll: move the slicer forward/back (clamped to edges)
-//   - Hold LEFT mouse and drag: rotate the cube/slice
-//   - Up/Down arrows: zoom in/out
-
 #include <glad/glad.h>
 #include <GLFW/glfw3.h>
 
@@ -32,7 +16,6 @@ float3 electron1 = make_float3(0.5f, 0.0f, 0.5f);
 float3 electron2 = make_float3(-0.5f, 0.0f, -0.5f);
 
 // ----------------------------- Minimal math -----------------------------
-// Small, enough-for-this-file 4x4 matrix utilities (column-major, OpenGL style).
 struct Mat4 {
     float m[16]; // column-major: m[col*4 + row]
 };
