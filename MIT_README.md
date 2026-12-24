@@ -10,4 +10,8 @@ For the GPU programs, an NVIDIA GPU may be necessary to run even the .exe file, 
 
 FYI, many files were renamed after uploading to avoid confusion.
 
-Big Warning: if you do decide to run some programs, your cursor might get trapped in the first-person view, as pressing ESC might seem useless. This is because I did not bother with fixing the bug that causes that issue before cloning my initial ray tracer a bunch of times for other projects. To fix this issue, simply spam the ESC button and drag your mouse as much as possible in one direction. 
+Warning: if you do decide to run some programs, your cursor might get trapped in the first-person view, as pressing ESC might seem useless. This is because I did not bother with fixing the bug that causes that issue before cloning my initial ray tracer a bunch of times for other projects. To fix this issue, simply spam the ESC button and drag your mouse as much as possible in one direction.
+
+Bigger Warning: If you happen to be a drone hobbyist, I would advise you not to try to use my files to adapt your own ESC/FC firmware. I have mentioned in the READMEs that the uploaded collection is not complete for the sake of presentation.
+
+I should've covered all of these programs in my video, so you can rewatch for visuals if you don't want to run the executables.
