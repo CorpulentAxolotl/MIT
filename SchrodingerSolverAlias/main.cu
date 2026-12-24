@@ -377,7 +377,7 @@ static void KeyCallback(GLFWwindow* window,
                 float dz = cor.z - electron1.z;
 
                 double V =
-                    -1.0 / sqrt((double)cor.x*cor.x + (double)cor.y*cor.y + (double)cor.z*cor.z + 1e-6 * L * L * L)
+                    -4.0 / sqrt((double)cor.x*cor.x + (double)cor.y*cor.y + (double)cor.z*cor.z + 1e-6 * L * L * L)
                     +3.0 / sqrt((double)dx*dx + (double)dy*dy + (double)dz*dz + 1e-6 * L * L * L);
 
                 trips.emplace_back(p, p, kin_diag + V);
@@ -508,7 +508,7 @@ int main() {
     glDeleteShader(fs);
 
     // create points
-    const int N = 6000 + 1;
+    const int N = 3000 + 1;
     std::vector<glm::vec3> base(N);
     std::vector<glm::vec3> pos(N);
     std::vector<glm::vec3> col(N, glm::vec3(0.35f, 0.75f, 1.0f));
